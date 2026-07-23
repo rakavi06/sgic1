@@ -1,6 +1,6 @@
 package com.school.managementsystem.entity;
 
-public class School {
+public class Schooll {
     private Long Id;
-    private String Name;
+    private String fName;
 }
